@@ -4,7 +4,7 @@
 
 ## Overview
 
-<!-- AI Agent: Provide a brief description of what this application does -->
+<!-- AI Agent: Provide a brief description of what this application does --->
 
 ## Features
 

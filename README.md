@@ -1,6 +1,6 @@
 # Project Name
 
-<!-- AI Agent: Update this section with the actual project name and purpose -->
+<!--- AI Agent: Update this section with the actual project name and purpose --->
 
 ## Overview
 
@@ -37,7 +37,7 @@ This project is built with:
 - Bun installed
 - Convex account
 
-### Installation
+### Installations
 
 ```bash
 # Install dependencies
